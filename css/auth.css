@@ -1,0 +1,101 @@
+/* ===== AUTH PAGE STYLES ===== */
+
+.auth-main {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.auth-box {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    max-width: 450px;
+    width: 100%;
+}
+
+.auth-box h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.auth-box #authSubtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Toggle Auth */
+.toggle-auth {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #6b7280;
+}
+
+.toggle-auth button {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.toggle-auth button:hover {
+    text-decoration: underline;
+}
+
+/* Demo Note */
+.demo-note {
+    background: #dbeafe;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.demo-note p {
+    color: #1e40af;
+    font-size: 0.875rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .auth-main {
+        background: white;
+    }
+    
+    .auth-box {
+        padding: 2rem;
+        box-shadow: none;
+    }
+}

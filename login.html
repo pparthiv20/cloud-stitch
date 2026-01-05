@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Cloud Stitch</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <h1 class="logo" onclick="location.href='index.html'">Cloud Stitch</h1>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                </nav>
+                <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-main">
+        <div class="auth-box">
+            <h1 id="authTitle">Welcome Back!</h1>
+            <p id="authSubtitle">Login to continue shopping</p>
+
+            <form id="authForm" onsubmit="handleAuth(event)">
+                <!-- Name field (only for signup) -->
+                <div id="nameField" class="form-group hidden">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="btn-primary full-width" id="submitBtn">Login</button>
+            </form>
+
+            <div class="toggle-auth">
+                <p id="toggleText">
+                    Don't have an account? 
+                    <button type="button" onclick="toggleMode()">Sign Up</button>
+                </p>
+            </div>
+
+            <div class="demo-note">
+                <p>📝 Demo Mode: Use any email and password</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

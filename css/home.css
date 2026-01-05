@@ -1,0 +1,469 @@
+/* ===== HOME PAGE STYLES ===== */
+
+/* Main Container */
+main {
+    padding: 2rem 1rem;
+    min-height: 80vh;
+}
+
+/* Section Management */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+/* Headers */
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #6b7280;
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 0;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.step.active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.arrow {
+    color: #d1d5db;
+}
+
+/* ===== FILTERS ===== */
+.filters {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.filters select {
+    padding: 0.5rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    background: white;
+    cursor: pointer;
+}
+
+/* ===== GRID LAYOUTS ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Cloth Card */
+.cloth-card {
+    background: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cloth-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cloth-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.cloth-card .info {
+    padding: 1rem;
+}
+
+.cloth-card .type {
+    color: #2563eb;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.cloth-card .quality {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 1rem;
+    background: #f3f4f6;
+}
+
+.cloth-card .quality.premium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.cloth-card h3 {
+    margin: 0.5rem 0;
+}
+
+.cloth-card .description {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+
+.cloth-card .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cloth-card .price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* ===== INFO BOX ===== */
+.info-box {
+    background: #dbeafe;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.info-box h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== OPTIONS ===== */
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.option-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.option-card:hover {
+    border-color: #2563eb;
+    transform: translateY(-5px);
+}
+
+.option-card.featured {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+}
+
+.option-card .badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #fbbf24;
+    color: #1e3a8a;
+    padding: 0.25rem 1rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 0 0.5rem 0 0.5rem;
+}
+
+.option-card .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.option-card h3 {
+    margin-bottom: 1rem;
+}
+
+.option-card p {
+    margin-bottom: 1.5rem;
+    color: #6b7280;
+}
+
+.option-card.featured p {
+    color: #dbeafe;
+}
+
+.option-card .price {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.option-card.featured .btn-primary {
+    background: white;
+    color: #2563eb;
+}
+
+/* ===== TAILOR CARD ===== */
+.tailor-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.tailor-card:hover {
+    border-color: #2563eb;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tailor-card .header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.tailor-card .rating {
+    color: #fbbf24;
+    font-weight: 600;
+}
+
+.tailor-card .experience {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.tailor-card h3 {
+    margin-bottom: 0.75rem;
+}
+
+.tailor-card .detail {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.tailor-card .pricing {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+.tailor-card .stitching-price {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: #059669;
+    margin-bottom: 0.75rem;
+}
+
+/* ===== SUMMARY BOX ===== */
+.summary-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.summary-box .success-icon {
+    width: 4rem;
+    height: 4rem;
+    background: #d1fae5;
+    color: #059669;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.summary-box h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#summaryBadge {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#summaryBadge .badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.badge.blue {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.badge.green {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+#summaryDetails {
+    background: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.detail-row .label {
+    color: #6b7280;
+}
+
+.detail-row .value {
+    font-weight: 600;
+}
+
+.total-price {
+    background: #dbeafe;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.total-price span:last-child {
+    font-size: 1.75rem;
+    color: #2563eb;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.actions button {
+    flex: 1;
+    padding: 0.75rem;
+}
+
+/* ===== SUCCESS BOX ===== */
+.success-box {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.success-box .success-icon.large {
+    width: 5rem;
+    height: 5rem;
+    background: #d1fae5;
+    color: #059669;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.success-box h2 {
+    color: #059669;
+    margin-bottom: 1rem;
+}
+
+.order-id {
+    color: #6b7280;
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+}
+
+.delivery-info {
+    background: #dbeafe;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.delivery-info p {
+    color: #1e40af;
+    font-weight: 600;
+}
+
+#orderDetails {
+    background: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .options {
+        grid-template-columns: 1fr;
+    }
+    
+    .actions {
+        flex-direction: column;
+    }
+    
+    .filters {
+        flex-direction: column;
+    }
+}
