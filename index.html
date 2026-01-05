@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Stitch - Premium Fabrics & Tailoring</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <h1 class="logo" onclick="location.href='index.html'">Cloud Stitch</h1>
+                <nav class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About Us</a>
+                    <button id="authBtn" class="btn-primary" onclick="location.href='login.html'">Login / Sign Up</button>
+                    <div id="userInfo" class="user-info hidden">
+                        <span id="userName"></span>
+                        <button class="btn-secondary" onclick="logout()">Logout</button>
+                    </div>
+                </nav>
+                <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progress Indicator -->
+    <div id="progressBar" class="progress-bar">
+        <div class="container">
+            <div class="steps">
+                <span id="step1" class="step active">1. Select Cloth</span>
+                <span class="arrow">→</span>
+                <span id="step2" class="step">2. Choose Option</span>
+                <span class="arrow">→</span>
+                <span id="step3" class="step">3. Select Tailor</span>
+                <span class="arrow">→</span>
+                <span id="step4" class="step">4. Checkout</span>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- SECTION 1: Cloth Selection -->
+        <section id="clothSection" class="section active">
+            <h2>Select Your Cloth</h2>
+            <p class="subtitle">Choose from our premium collection</p>
+
+            <!-- Filters -->
+            <div class="filters">
+                <select id="typeFilter" onchange="filterCloths()">
+                    <option value="all">All Types</option>
+                    <option value="suit">Suit</option>
+                    <option value="shirt">Shirt</option>
+                    <option value="pants">Pants</option>
+                    <option value="blazer">Blazer</option>
+                </select>
+                <select id="qualityFilter" onchange="filterCloths()">
+                    <option value="all">All Quality</option>
+                    <option value="premium">Premium</option>
+                    <option value="standard">Standard</option>
+                </select>
+                <select id="priceFilter" onchange="filterCloths()">
+                    <option value="all">All Prices</option>
+                    <option value="low">Under ₹1,500</option>
+                    <option value="medium">₹1,500 - ₹3,000</option>
+                    <option value="high">Above ₹3,000</option>
+                </select>
+            </div>
+
+            <!-- Cloth Grid -->
+            <div id="clothGrid" class="grid"></div>
+        </section>
+
+        <!-- SECTION 2: Purchase Options -->
+        <section id="optionSection" class="section">
+            <button class="back-btn" onclick="goTo('cloth')">← Back</button>
+            <div id="selectedCloth" class="info-box"></div>
+            
+            <h2>Choose Your Option</h2>
+            <p class="subtitle">Buy cloth only or get it ready-to-wear</p>
+
+            <div class="options">
+                <div class="option-card" onclick="selectOption('cloth-only')">
+                    <div class="icon">🛍️</div>
+                    <h3>Buy Cloth Only</h3>
+                    <p>Get the fabric delivered to your doorstep</p>
+                    <div class="price" id="clothPrice">₹0</div>
+                    <button class="btn-primary">Select</button>
+                </div>
+
+                <div class="option-card featured" onclick="selectOption('ready-to-wear')">
+                    <span class="badge">RECOMMENDED</span>
+                    <div class="icon">✂️</div>
+                    <h3>Ready-to-Wear</h3>
+                    <p>Cloth + Expert stitching from our tailors</p>
+                    <div class="price" id="readyPrice">₹0</div>
+                    <button class="btn-primary">Select</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Tailor Selection -->
+        <section id="tailorSection" class="section">
+            <button class="back-btn" onclick="goTo('option')">← Back</button>
+            <div id="selectedCloth2" class="info-box"></div>
+            
+            <h2>Select Your Tailor</h2>
+            <p class="subtitle">Choose an expert tailor for stitching</p>
+
+            <div id="tailorGrid" class="grid"></div>
+        </section>
+
+        <!-- SECTION 4: Order Summary -->
+        <section id="summarySection" class="section">
+            <button class="back-btn" id="summaryBackBtn" onclick="goTo('option')">← Back</button>
+            
+            <div class="summary-box">
+                <div class="success-icon">✓</div>
+                <h2>Order Summary</h2>
+                
+                <div id="summaryBadge"></div>
+                <div id="summaryDetails"></div>
+                
+                <div class="total-price">
+                    <span>Total Amount</span>
+                    <span id="totalPrice">₹0</span>
+                </div>
+
+                <div class="actions">
+                    <button class="btn-secondary" onclick="goTo('cloth')">Start Over</button>
+                    <button class="btn-primary" onclick="checkout()">Proceed to Checkout</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Order Success -->
+        <section id="successSection" class="section">
+            <div class="success-box">
+                <div class="success-icon large">✓</div>
+                <h2>Order Placed Successfully!</h2>
+                <p class="order-id" id="orderId">Order #CS123456</p>
+                
+                <div class="delivery-info">
+                    <p id="deliveryMsg">Expected Delivery: 3 days</p>
+                </div>
+
+                <div id="orderDetails"></div>
+
+                <button class="btn-primary" onclick="goTo('cloth')">Continue Shopping</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/home.js"></script>
+</body>
+</html>
